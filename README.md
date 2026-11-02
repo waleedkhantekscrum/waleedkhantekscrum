@@ -24,7 +24,7 @@ My repositories showcase various projects and experiments. Feel free to explore 
 
 ## 🛠️ Technologies & Languages
 
-I work with a variety of technologies including:
+I work with a variety of technologies, including:
 - **Languages:** (In Progress - Projects coming soon)
 - **Platforms:** GitHub, Git, and modern development workflows
 - **Methodologies:** Clean Code, Test-Driven Development
@@ -36,6 +36,7 @@ I work with a variety of technologies including:
 ## 🤝 Let's Connect
 
 - **GitHub:** [@waleedkhantekscrum](https://github.com/waleedkhantekscrum)
+- **Gmail:** [waleedkhan.tekscrum@gmail.com](mailto:waleedkhan.tekscrum@gmail.com)
 - **Open to:** Collaboration, contributions, and meaningful discussions
 - **Interested in:** Learning, networking, and working on interesting projects
 
@@ -46,5 +47,3 @@ This portfolio is a work in progress and will be continuously updated with new p
 ---
 
 **Made with ❤️ by Waleed Khan**
-
-*Last updated: October 2026*
