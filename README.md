@@ -24,9 +24,12 @@ My repositories showcase various projects and experiments. Feel free to explore 
 
 ## 🛠️ Technologies & Languages
 
-I work with a variety of technologies, including:
-- **Languages:** (In Progress - Projects coming soon)
-- **Platforms:** GitHub, Git, and modern development workflows
+- **Languages:** TypeScript, JavaScript, HTML, CSS, SQL
+- **Learning:** Rust
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** NestJS, Node.js, Payload CMS
+- **Databases & Services:** Supabase, PostgreSQL, Redis
+- **Platforms & Tools:** GitHub, Git, Vercel, REST APIs
 - **Methodologies:** Clean Code, Test-Driven Development
 
 ## 📊 GitHub Stats
